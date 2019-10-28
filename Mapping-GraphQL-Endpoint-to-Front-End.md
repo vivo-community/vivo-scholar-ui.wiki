@@ -1,0 +1,1181 @@
+# About Section including Photo
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      #could we combine these three and construct a new attribute of "name FML" and then remove the individual attributes?
+               firstName
+		middleName
+		lastName 
+		name #rename "name_LFM"
+      #If we support all of these IDs, where would we display them?
+      	        id
+		uid
+		uin
+		scopusId
+		healthCareProviderId
+		eraCommonsId
+		netid
+		orcidId
+                researcherId
+		isiResearcherId
+		isni
+                overview
+    #Can we combine these to Image with two subselections of "originalImage" and "thumbnailImage"?  
+                image
+		thumbnail
+   }   
+    
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+```
+# Contact Info
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      
+    additionalEmails #OVERVIEW SECTION. Rename to "emails".
+      email #Remove
+      primaryEmail #Remove
+      phone
+      fax
+      #Of these , don't know if we need all of the separate attributes, or if they can be combined
+      streetAddress
+      locality 
+      postalCode
+      country
+      geographicLocation
+      locatedInFacility #Not sure what would be in this field.  Perhaps remove.
+   
+    
+    
+    }   
+    
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+
+```
+# Professional Links
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      
+    websites{
+	clazz #remove
+	id 
+	label
+	syncIds #remove
+	url}
+	youtube #remove
+	twitter	#remove
+      
+    }   
+    
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+```
+# Background/Education
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      
+ 
+      educationAndTraining{
+				abbreviation
+				clazz
+				endDate
+				field
+				id
+				info
+				label #remove
+				name
+				#organization {clazz, id,label,syncIds}
+				startDate
+				syncIds #remove
+			  }
+      credentials{
+				clazz
+				dateIssued
+				  id
+				  label
+				  syncIds
+			  }
+      credentialEligibilityAttained{
+
+				clazz
+				  id
+				  label
+				  syncIds
+				type
+			  }
+    }   
+    
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+
+
+
+
+
+
+```
+# Positions
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      
+    preferredTitle
+			 hrJobTitle
+      headOf{ #keep for beta?
+        clazz
+        endDate
+        id
+        label
+        organization{
+          	clazz
+          	id
+          	label
+          	syncIds #remove
+        }
+        startDate
+        syncIds
+        type
+      }
+    memberOf{ #keep for beta?
+        clazz
+        endDate
+        id
+        label
+        organization{
+          	clazz
+        		id
+        		label
+        		syncIds
+        					}
+        startDate
+        syncIds
+        type
+      }
+      positions{# might just want to keep id, title, type, dateTimeIntervalStart, dateTimeIntervalEnd, maybe abstractText if we want a description
+        abstractText
+        administeredBy{
+          	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        awardConferredBy {
+          abbreviation
+          clazz
+          id
+          label
+          preferredLabel
+          syncIds
+          type
+        }
+        awardOrHonorFor{
+           	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        awardedBy{
+          abbreviation
+          clazz
+          id
+          label
+          preferredLabel
+          syncIds
+          type
+        }
+        clazz
+        coPrincipalInvestigators {
+          clazz
+          id
+          label
+          syncIds
+        }
+        contributors{
+          	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        dateTimeIntervalEnd
+        dateTimeIntervalStart
+        description
+        directCosts
+        geographicFocus {
+          	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        grantSubcontractedThrough{
+          	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        id
+        image
+        inheresIn{
+          	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        localAwardId
+        modTime
+        organization {
+          	clazz
+          id
+          label
+          syncIds
+          
+        }
+        outputOf{
+          	clazz
+          id
+          label
+          syncIds
+          type
+                  }
+        participatesIn {
+          	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        principalInvestigators{
+          	clazz
+          id
+          label
+          syncIds
+          
+        }
+        providesFundingFor{
+          	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        receiptOf{
+          	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        sameAs{
+          	clazz
+          id
+          label
+          syncIds
+          
+        }
+        specifiedOutputOf{
+          	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        sponsorAwardId
+        subGrant {
+          	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        subGrantOf{
+        	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        subjectAreas{	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        supportedPublicationOrOtherWork{
+          	clazz
+          id
+          label
+          syncIds
+          type
+        }
+        syncIds
+        title
+        totalAwardAmount
+        type
+        websites{
+          	clazz
+          id
+          label
+          syncIds
+          url
+        }
+        yearAwarded
+
+      }
+   
+    
+    }   
+    
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+
+
+
+```
+# Extra Stuff
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+     clazz ##Overall, is there enough overlap between  "clazz" and "type" that we can keep only one?
+     modTime #remove
+     sameAs{ #remove all
+          clazz 
+          id
+          label
+          syncIds}
+     type  #keep
+     featuredProfileDisplay #Remove. TAMU's ontology extension. 
+    }
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+```
+# Teaching & Mentoring
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      
+ 
+      advisee{   #Rename "advisorTo"
+          candidacy #not sure what data goes in here..if there's a better name for this field
+          clazz #how does this value compare to the type?  Maybe we just need one or the other.
+          endDate
+          id
+          label
+          startDate
+          syncIds #Remove
+          type}
+      adviseeOf{ #TEACHING & MENTORING SECTION.  Rename "hasAdvisors"
+          candidacy #not sure what data goes in here..if there's a better name for this field
+          clazz #how does this value compare to the type?  Maybe we just need one or the other.
+          endDate
+          id
+          label
+          startDate
+          syncIds
+          type
+      }
+    }   
+    
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+
+```
+# Professional Activities
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      
+ 
+   attendedEvents{ 
+              clazz #how does this value compare to the type?  Maybe we just need one or the other.
+              endDate
+              id
+              label
+              startDate
+              syncIds #Remove
+              type
+      }
+      clinicalActivities{ 
+           clazz #how does this value compare to the type?  Maybe we just need one or the other.
+              endDate
+              id
+              label 
+       				 role
+              startDate
+              syncIds #Remove
+              type
+      }
+      
+      professionalServiceActivities{
+        	clazz
+        	endDate
+        id
+        label
+        role
+        startDate
+        syncIds
+        type
+      }
+	   organizerOfEvent{
+        clazz
+        endDate
+        id
+        label
+        startDate
+        syncIds
+        type
+      }
+      otherResearchActivities{
+          clazz
+        endDate
+        id
+        label
+        role
+        startDate
+        syncIds
+
+      }
+      outreachAndCommunityServiceActivities{
+        clazz
+        endDate
+        id
+        label
+        role
+        startDate
+        syncIds
+        type
+      }
+
+
+    }   
+    
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+```
+# Awards & Honors
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      
+ 
+        awardsAndHonors{ #NOT SURE WHICH SECTION THIS WOULD BE IN BUT WE NEED IT
+        	clazz 
+          date
+          id
+          label
+          syncIds #Remove
+      }
+      clazz #how does this value compare to the type?  Maybe we just need one or the other.
+    }   
+  
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+
+```
+# Grants/Funding
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      
+ 
+        #GRANTS/FUNDING SECTION.  These three calls return grant. Could we...
+      #1. Replace all three of these with a call that returns all grants regardless of role?
+      #2. Model all the data like researcherOn and just include the "role" as a new sub-selection?
+       coPrincipalInvestigatorOn 
+       principalInvestigatorOn
+       researcherOn{
+          awardedBy {
+            clazz
+            id
+            label
+            preferredLabel
+            syncIds }
+                
+        clazz
+        endDate
+        id
+        label
+        role
+        startDate
+        syncIds
+      }
+      
+      id
+    keywords
+      name
+      type
+    }   
+    
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+```
+# Patents
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      
+ 
+        assigneeForPatent{ 
+          clazz
+          date
+          id
+          label
+          syncIds
+          type
+      }
+    }   
+    
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+```
+# Publications - In Progress
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      
+ 
+    publications{
+        abbreviation
+        abstractText
+        assignees{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        authorList
+        authors{
+          clazz
+          id
+          label
+          organizations{
+            clazz
+            id
+            label
+            syncIds
+          }
+          rank
+          syncIds
+          type
+
+        }
+        bookTitle
+        chapter
+        citations{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        citedBy{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        citesAsDataSource{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        clazz
+        dateFiled
+        dateIssued
+        documentParts{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        documentationForProjectOrResource{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        doi
+        eanucc13
+        edition
+        editorList
+        editors{
+          clazz
+          id
+          label
+          rank
+          syncIds
+          type
+        }
+        eissn
+        etdChairedBy{
+          clazz
+          email
+          id
+          label
+          organization {
+            clazz
+            id
+            label
+            syncIds}
+          syncIds
+
+        }
+        features{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        geographicFocus{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        globalCitationFrequency{
+          clazz
+          id
+          label
+          syncIds
+        }
+        hasPublicationVenueFor{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        iclCode
+        id
+        identifier
+        image
+        isAbout{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        isTemplate
+        isbn10
+        isbn13
+        issn
+        issue
+        keywords
+        lccn
+        mentions{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        modTime
+        nihmsid
+        numberOfPages
+        oclcnum
+        outputOfProcessOrEvent{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        pageEnd
+        pageStart
+        participatesIn{
+          clazz
+          id
+          label
+          syncIds
+
+        }
+        patentNumber
+        placeOfPublication
+        pmcid
+        pmid
+        presentedAt{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        publicationDate
+        publicationVenue
+        publisher
+        receipts{
+          clazz
+          id
+          label
+          syncIds
+
+        }
+        reproducedIn{
+          clazz
+          id
+          label
+          syncIds
+          type}
+        reproduces{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        restrictions
+        sameAs{
+          clazz
+          id
+          label
+          syncIds
+
+        }
+        specifiedOutputOf{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        status
+        subjectAreas{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        supportedBy{
+          clazz
+          id
+          label
+          syncIds
+
+        }
+        syncIds
+        thumbnail
+        title
+        translationOf{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        translations{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        translators{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        type
+        uri
+        volume
+        websites{
+          clazz
+          id
+          label
+          syncIds
+          url
+        }
+      }
+    }   
+    
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+
+
+```
+#  Publishing Activities- In Progress
+```graphql
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      
+ 
+   researchOverview
+           
+      reviewerOf{
+
+        clazz
+        endDate
+        id
+        label
+        startDate
+        syncIds
+        type
+      }
+	  
+	   etdChairOf{
+        clazz
+        id
+        label
+        publicationDate
+        syncIds
+        url
+
+      }
+       
+     
+      translatorOf{
+        clazz
+        date
+        id
+        label
+        syncIds
+        type
+      }
+    }   
+    
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
