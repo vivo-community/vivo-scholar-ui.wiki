@@ -4,6 +4,7 @@ Some questions are:
 2. For each data section, which attributes will get used in the front-end?  Can we suppress the others from GraphQL?
 3. For each data section, which attributes are needed but missing?  
 4. How is "type" used versus "clazz"? "Label" vs "Name"?  Do we need both and if so, could we make the distinction clearer?
+5.  For our sample data set, could we setup a 3-5 people with all of (or most of) these attributes?
 
 # About Section including Photo
 ```graphql
