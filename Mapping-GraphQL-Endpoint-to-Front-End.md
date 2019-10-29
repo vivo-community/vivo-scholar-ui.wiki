@@ -1,3 +1,5 @@
+### Run queries here: https://scholars-discovery-scholars.cloud.duke.edu/gui
+
 # About Section including Photo
 ```graphql
 query {
