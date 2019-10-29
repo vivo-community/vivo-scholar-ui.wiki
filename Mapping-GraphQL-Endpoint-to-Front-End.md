@@ -1,4 +1,6 @@
 ### Run queries here: https://scholars-discovery-scholars.cloud.duke.edu/gui
+Goal: To facilitate discussions around mapping the GraphQL endpoint to the front-end. The following queries assign all possible data elements in personsFacetedSearch to sections that roughly match the mockups.  Let's confirm which data elements should stay and need to be accounted for in the mockups (profile page, entity pages, and search).
+
 Some questions are:
 1. Which of data sections will be in VIVO Scholars and which tab will it fall under?
 2. For each data section, which attributes will get used in the front-end?  Can we suppress the others from GraphQL?
