@@ -946,7 +946,7 @@ query {
           id
           label
           syncIds
-          type
+          
         }
         iclCode
         id
@@ -1005,8 +1005,20 @@ query {
           type
         }
         publicationDate
-        publicationVenue
-        publisher
+        publicationVenue{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
+        publisher{
+          clazz
+          id
+          label
+          syncIds
+          type
+        }
         receipts{
           clazz
           id
@@ -1048,7 +1060,7 @@ query {
           id
           label
           syncIds
-          type
+          
         }
         supportedBy{
           clazz
@@ -1111,7 +1123,6 @@ query {
     }
   }
 }
-
 
 ```
 #  Publishing Activities- In Progress
