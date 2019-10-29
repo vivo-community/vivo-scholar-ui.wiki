@@ -813,7 +813,7 @@ query {
   }
 }
 ```
-# Publications - In Progress
+# Publications
 ```graphql
 query {
   personsFacetedSearch(
