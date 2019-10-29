@@ -32,9 +32,18 @@ query {
 		isiResearcherId
 		isni
                 overview
+      researchOverview
+      researchAreas{
+        clazz
+        id
+        label
+        syncIds
+        
+      }
     #Can we combine these to Image with two subselections of "originalImage" and "thumbnailImage"?  
                 image
 		thumbnail
+      
    }   
     
     page {
