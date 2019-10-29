@@ -1,4 +1,9 @@
 ### Run queries here: https://scholars-discovery-scholars.cloud.duke.edu/gui
+Some questions are:
+1. Which of data sections will be in VIVO Scholars and which tab will it fall under?
+2. For each data section, which attributes will get used in the front-end?  Can we suppress the others from GraphQL?
+3. For each data section, which attributes are needed but missing?  
+4. How is "type" used versus "clazz"? "Label" vs "Name"?  Do we need both and if so, could we make the distinction clearer?
 
 # About Section including Photo
 ```graphql
