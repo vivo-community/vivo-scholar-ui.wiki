@@ -41,8 +41,8 @@ query {
         
       }
     #Can we combine these to Image with two subselections of "originalImage" and "thumbnailImage"?  
-                image
-		thumbnail
+    image #rename imageOriginal
+		thumbnail #rename imageThumbnail
       
    }   
     
