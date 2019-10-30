@@ -164,3 +164,124 @@ query {
     }
   }
 }
+
+```
+# Concept Example
+```graphql
+query {
+  conceptsFacetedSearch(
+    boosts:[],
+    facets: [{field: "keywords"}],
+    filters: [{field:"name", opKey:"EQUALS", value:"Semantic Web"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      associatedDepartments{
+          clazz
+          id
+          label
+          syncIds
+      }
+      awardConferredBy{
+        clazz
+          id
+          label
+          syncIds
+        	type
+      }
+      awardConferredByPreferredLabel
+      awardOrHonorFor{
+         clazz
+          id
+          label
+          syncIds
+        	type
+      }
+      broaderConcepts{
+         clazz
+          id
+          label
+          syncIds
+        	type
+      }
+      clazz
+      id
+      image
+      modTime
+      name
+      narrowerConcepts{
+         clazz
+          id
+          label
+          syncIds
+        	type
+      }
+      receipts{
+         clazz
+          id
+          label
+        	recipientName
+          syncIds
+        	
+      }
+      relatedConcepts{
+         clazz
+          id
+          label
+          syncIds
+        	type
+      }
+      researchAreaOf{
+         clazz
+          id
+          label
+        organizations{
+          clazz
+          id
+          label
+          syncIds
+                    
+        }
+          syncIds
+        	title
+      }
+      sameAs{
+        clazz
+          id
+          label
+          syncIds
+      }
+      syncIds
+      thumbnail
+      type
+      websites{
+        clazz
+          id
+          label
+          syncIds
+        url
+      }
+      yearAwarded  
+    }
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
