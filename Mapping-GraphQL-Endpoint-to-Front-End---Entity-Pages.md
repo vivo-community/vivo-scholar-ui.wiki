@@ -167,6 +167,7 @@ query {
 
 ```
 # Concept Example
+http://openvivo.org/individual?uri=http%3A%2F%2Fid.worldcat.org%2Ffast%2F1112076
 ```graphql
 query {
   conceptsFacetedSearch(
@@ -291,6 +292,7 @@ query {
 
 ```
 # Document Example 
+http://openvivo.org/display/n130559
 ```graphql
 
 query {
@@ -601,5 +603,300 @@ query {
 }
 
 ```
-# Organization Example 
+# Organization Example  
+http://openvivo.org/display/grid.265892.2
 ```graphql
+query {
+organizationsFacetedSearch(
+    boosts:[],
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"grid.265892.2"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      abbreviation
+      administersGrant{
+        clazz
+        date
+        id
+        label
+        syncIds
+      }
+      affiliatedResearchAreas{
+        clazz
+        id
+        label
+        syncIds
+      }
+      assigneeForPatent{
+        clazz
+        date
+        id
+        label
+        syncIds
+      }
+      attendedEvents{
+        clazz
+        date
+        id
+        label
+        syncIds
+      }
+      awardOrHonorGiven{
+        clazz
+        date
+        id
+        label
+        syncIds
+      }
+      awardOrHonorReceived{
+        clazz
+        date
+        id
+        label
+        syncIds
+      }
+      awardsGrant{
+        clazz
+        date
+        id
+        label
+        syncIds
+      }
+      clazz
+      clinicalActivities{
+        clazz
+        id
+        label
+        syncIds
+      }
+      contractOrProviderForService{
+        clazz
+        id
+        label
+        syncIds
+      }
+      convenerOfEvents{
+        clazz
+        date
+        id
+        label
+        syncIds
+      }
+      country
+      courses{
+        clazz
+        id
+        label
+        syncIds
+      }
+      date
+      degrees{
+        clazz
+        id
+        label
+        syncIds
+      }
+      emailAddress
+      fax
+      featuredIn{
+        clazz
+        date
+        id
+        label
+        syncIds
+        type
+      }
+      geographicLocation
+      governingAuthorityFor{
+        clazz
+        id
+        label
+        syncIds
+      }
+      hasAffiliatedOrganizations{
+        clazz
+        id
+        label
+        syncIds
+      }
+      hasCollaboratingOrganizationOrGroup{
+        clazz
+        id
+        label
+        syncIds}
+      hasEquipment{
+        clazz
+        id
+        label
+        syncIds
+      }
+      hasSubOrganizations{ #not returning what's in OpenVIVO
+        clazz
+        id
+        label
+        syncIds
+      }
+      id
+      image
+      keywords
+      leadOrganizationOf{
+        clazz
+        id
+        label
+        syncIds
+      }
+      locality
+      locatedAtFacilities{
+        clazz
+        id
+        label
+        syncIds
+      }
+      memberOf{
+        clazz
+        id
+        label
+        syncIds
+      }
+      modTime
+      name
+      orgId
+      organizationForTraining{
+        clazz
+        endDate
+        id
+        label
+        startDate
+        syncIds
+        trainee{
+          clazz
+          id
+          label
+          syncIds
+        }
+      }
+      organizationWithin{#not returning what's in OpenVIVO
+        clazz
+        id
+        label
+        syncIds
+      }
+      outreachAndCommunityServiceActivities{
+        clazz
+        id
+        label
+        syncIds
+      }
+      overview
+      people {name}
+      performsHumanStudy{
+        clazz
+        id
+        label
+        syncIds
+      }
+      phone
+      postalCode
+      predecessorOrganizations{
+        clazz
+        id
+        label
+        syncIds
+      }
+      presentations{
+        clazz
+        date
+        event
+        id
+        label
+        syncIds
+      }
+      publications{
+        clazz
+        date
+        id
+        label
+        syncIds
+        type
+      }
+      publisherOf{
+        clazz
+        date
+        id
+        label
+        syncIds
+        type
+      }
+      region
+      sameAs{
+        clazz
+        id
+        label
+        syncIds
+        
+      }
+      sponsorsAwardOrHonor{
+         clazz
+        id
+        label
+        syncIds
+        type
+      }
+      streetAddress
+      subcontractsGrant{
+         clazz
+        date
+        id
+        label
+        syncIds
+      }
+      successorOrganizations{
+         clazz
+        id
+        label
+        syncIds
+      }
+      syncIds
+      thumbnail
+      translatorOf{
+         clazz
+        date
+        id
+        label
+        syncIds
+        type
+      }
+      type
+      websites{
+         clazz
+        id
+        label
+        syncIds
+        url
+      }
+      
+           
+    }
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
