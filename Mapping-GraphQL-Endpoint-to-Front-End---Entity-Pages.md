@@ -1069,3 +1069,216 @@ query {
     }
   }
 }
+
+```
+# Relationship Example
+http://openvivo.org/display/jou.2213-7793 
+```graphql
+query {
+ relationshipsFacetedSearch(
+    boosts:[],
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n17107"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      abstractText
+      administeredBy{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      awardConferredBy{
+        abbreviation
+        clazz
+        id
+        label
+        preferredLabel
+        syncIds
+        type
+      }
+      awardOrHonorFor{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      awardedBy{
+         abbreviation
+        clazz
+        id
+        label
+        preferredLabel
+        syncIds
+        type
+      }
+      clazz
+      coPrincipalInvestigators{
+        clazz
+        id
+        label
+        syncIds
+       
+      }
+      contributors{
+        clazz
+        id
+        label
+        role
+        syncIds
+        type
+      }
+      dateTimeIntervalEnd
+      dateTimeIntervalStart
+      description
+      directCosts
+      geographicFocus{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      grantSubcontractedThrough{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      id
+      image
+      inheresIn{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      localAwardId
+      modTime
+      organization{
+        clazz
+        id
+        label
+        syncIds
+       
+      }
+      outputOf{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      participatesIn{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      principalInvestigators{
+        clazz
+        id
+        label
+        syncIds
+        
+      }
+      providesFundingFor{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      receiptOf{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      sameAs{
+        clazz
+        id
+        label
+        syncIds
+        
+      }
+      specifiedOutputOf{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      sponsorAwardId
+      subGrant{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      subGrantOf{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      subjectAreas{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      supportedPublicationOrOtherWork{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      syncIds
+      thumbnail
+      title
+      totalAwardAmount
+      type
+      websites{
+        clazz
+        id
+        label
+        syncIds
+        url
+      }
+      yearAwarded
+      
+    }
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
