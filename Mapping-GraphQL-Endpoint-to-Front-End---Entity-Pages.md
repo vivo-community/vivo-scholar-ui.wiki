@@ -285,3 +285,321 @@ query {
     }
   }
 }
+
+
+
+
+```
+# Document Example 
+```graphql
+
+query {
+  documentsFacetedSearch(
+    boosts:[],
+    facets: [{field: "keywords"}],
+    filters: [{field:"doi", opKey:"EQUALS", value:"http://doi.org/10.17605/OSF.IO/MRQ8X"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+     abbreviation
+      abstractText
+      assignees{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      authorList
+      authors{
+        clazz
+        id
+        label
+        organizations{
+          clazz
+        	id
+        	label
+          syncIds
+        }
+        rank
+        syncIds
+        type
+      }
+      bookTitle
+      chapter
+      citations{
+        	clazz
+        	id
+        	label
+          syncIds
+        	type
+        
+      }
+      citedBy{
+        	clazz
+        	id
+        	label
+          syncIds
+        	type
+      }
+      citesAsDataSource{
+        	clazz
+        	id
+        	label
+          syncIds
+        	type
+      }
+      clazz
+      dateFiled
+      dateIssued
+      documentParts{
+        	clazz
+        	id
+        	label
+          syncIds
+        	type
+      }
+      documentationForProjectOrResource{
+        	clazz
+        	id
+        	label
+          syncIds
+        	type
+      }
+      doi
+      eanucc13
+      edition
+      editorList
+      editors{
+        	clazz
+        	id
+        	label
+        	rank
+          syncIds
+        	type
+      }
+      eissn
+      etdChairedBy{
+        	clazz
+        	email
+        	id
+        	label
+        	organization{
+            clazz
+        		id
+        		label
+            syncIds
+          }
+          syncIds
+        	
+      }
+      features{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      geographicFocus{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      globalCitationFrequency{
+        clazz
+        	id
+        	label
+        	syncIds
+        	
+      }
+      hasPublicationVenueFor{
+        clazz
+        	id
+        	label
+        	syncIds
+      }
+      iclCode
+      id
+      identifier
+      image
+      isAbout{
+        	clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      isTemplate
+      isbn10
+      isbn13
+      issn
+      issue
+      keywords
+      lccn
+      mentions{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      modTime
+      nihmsid
+      numberOfPages
+      oclcnum
+      outputOfProcessOrEvent{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      pageEnd
+      pageStart
+      participatesIn{
+        clazz
+        	id
+        	label
+        	syncIds
+        	      }
+      patentNumber
+      placeOfPublication
+      pmcid
+      pmid
+      presentedAt{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      publicationDate
+      publicationVenue{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      publisher{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      receipts{
+        clazz
+        	id
+        	label
+        	syncIds
+        	
+      }
+      reproducedIn{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      reproduces{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      restrictions
+      sameAs{
+        clazz
+        	id
+        	label
+        	syncIds
+        	
+      }
+      specifiedOutputOf{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      status
+      subjectAreas{
+        clazz
+        	id
+        	label
+        	syncIds
+        	
+      }
+      supportedBy{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      syncIds
+      thumbnail
+      title
+      translationOf{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      translations{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      translators{
+        clazz
+        	id
+        	label
+        	syncIds
+        	type
+      }
+      type
+      uri
+      volume
+      websites{
+        clazz
+        	id
+        	label
+        	syncIds
+        	url
+      }
+           
+    }
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+
+```
+# Organization Example 
+```graphql
