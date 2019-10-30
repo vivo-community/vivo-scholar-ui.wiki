@@ -1,10 +1,11 @@
 # Collection Example
+http://openvivo.org/display/jou.2213-7793 
 ```graphql
 query {
   collectionsFacetedSearch(
     boosts:[],
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"jou.0001-0340"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"jou.2213-7793"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
