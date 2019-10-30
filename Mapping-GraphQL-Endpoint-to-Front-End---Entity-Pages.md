@@ -901,3 +901,171 @@ organizationsFacetedSearch(
     }
   }
 }
+
+
+
+
+```
+# Processes
+http://openvivo.org/display/eventVIVO2017 
+```graphql
+
+query {
+ processesFacetedSearch(
+    boosts:[],
+    facets: [{field: "keywords"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"eventVIVO2017"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      clazz
+      contactInformation
+      credits
+      dateTimeIntervalEnd
+      dateTimeIntervalStart
+      description
+      geographicFocus{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      hasOutput{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      hasParticipant{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      hasPrerequisite{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      heldInFacility{
+        clazz
+        id
+        label
+        syncIds
+        
+      }
+      heldInGeographicLocation{
+        clazz
+        id
+        label
+        syncIds
+      }
+      id
+      image
+      inEventSeries{
+        clazz
+        id
+        label
+        syncIds
+      }
+      includesEvent{
+        clazz
+        id
+        label
+        syncIds
+      }
+      modTime
+      occursWithinEvent{
+        clazz
+        id
+        label
+        syncIds
+      }
+      offeredBy{
+        clazz
+        id
+        label
+        syncIds
+        type
+      }
+      outputPublicationOrOtherWork{
+         clazz
+        id
+        label
+        syncIds
+        type
+      }
+      participants{
+         clazz
+        id
+        label
+        role
+        syncIds
+        
+      }
+      prerequisiteFor{
+         clazz
+        id
+        label
+        syncIds
+        type
+      }
+      relatedDocuments{
+         clazz
+        id
+        label
+        syncIds
+        type
+      }
+      sameAs{
+         clazz
+        id
+        label
+        syncIds
+        
+      }
+      subjectAreas{
+        clazz
+        id
+        label
+        syncIds
+      }
+      syncIds
+      thumbnail
+      title
+      type
+      websites{
+        clazz
+        id
+        label
+        syncIds
+        url
+      }
+    }
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
