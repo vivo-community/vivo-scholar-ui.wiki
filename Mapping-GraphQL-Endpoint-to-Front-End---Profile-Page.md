@@ -87,18 +87,18 @@ query {
   ) {
     content {
       
-    additionalEmails #OVERVIEW SECTION. Rename to "emails".
+    	additionalEmails #OVERVIEW SECTION. Rename to "emails".
       email #Remove
       primaryEmail #Remove
-      phone
-      fax
+      phone #keep
+      fax #no
       #Of these , don't know if we need all of the separate attributes, or if they can be combined
-      streetAddress
-      locality 
-      postalCode
-      country
-      geographicLocation
-      locatedInFacility #Not sure what would be in this field.  Perhaps remove.
+      streetAddress #yes
+      locality #is this city? rename
+      postalCode #yes
+      country #yes
+      geographicLocation #yes
+      locatedInFacility #No
    
     
     
@@ -122,6 +122,7 @@ query {
   }
 }
 
+
 ```
 # Professional Links
 ```graphql
@@ -138,7 +139,7 @@ query {
   ) {
     content {
       
-    websites{
+    websites{ #listed alphabetically
 	clazz #remove
 	id 
 	label
