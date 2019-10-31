@@ -182,28 +182,33 @@ query {
   ) {
     content {
       
- 
-      educationAndTraining{
-				abbreviation
-				clazz
-				endDate
-				field
-				id
-				info
+ #degrees, training, and credentials would all be sorted together
+      educationAndTraining{ 
+				abbreviation #yes
+				clazz #?
+				endDate #yes
+				field #yes
+				id #yes
+				info #no
 				label #remove
-				name
-				#organization {clazz, id,label,syncIds}
-				startDate
+				name #no
+				organization {
+          clazz #?
+          id #?
+          label #yes
+          syncIds #no 
+        }
+				startDate #yes
 				syncIds #remove
 			  }
-      credentials{
+      credentials{ #yes, mix this in with education and training
 				clazz
 				dateIssued
-				  id
-				  label
-				  syncIds
+				  id #?
+				  label #example D.N.P. Board of Anesthesiology 1999
+				  syncIds #?
 			  }
-      credentialEligibilityAttained{
+      credentialEligibilityAttained{ #what is this? not for the beta
 
 				clazz
 				  id
@@ -230,7 +235,6 @@ query {
     }
   }
 }
-
 
 
 
