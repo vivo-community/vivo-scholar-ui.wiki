@@ -256,17 +256,18 @@ query {
   ) {
     content {
       
-    preferredTitle
-			 hrJobTitle
+    preferredTitle #yes, top of page
+    #combine head of, then positions sorted alphabetically, then memberOf sorted alphabetically.
+			 hrJobTitle #don't display. 
       headOf{ #keep for beta?
         clazz
-        endDate
+        endDate #keep
         id
-        label
-        organization{
+        label #keep
+        organization{ #position orgs link to organization entity pages
           	clazz
-          	id
-          	label
+          	id #
+          	label #keep 
           	syncIds #remove
         }
         startDate
@@ -372,56 +373,56 @@ query {
           syncIds
           
         }
-        outputOf{
+        outputOf{#no
           	clazz
           id
           label
           syncIds
           type
                   }
-        participatesIn {
+        participatesIn {#no
           	clazz
           id
           label
           syncIds
           type
         }
-        principalInvestigators{
+        principalInvestigators{#no
           	clazz
           id
           label
           syncIds
           
         }
-        providesFundingFor{
+        providesFundingFor{#no
           	clazz
           id
           label
           syncIds
           type
         }
-        receiptOf{
+        receiptOf{#no
           	clazz
           id
           label
           syncIds
           type
         }
-        sameAs{
+        sameAs{#no
           	clazz
           id
           label
           syncIds
           
         }
-        specifiedOutputOf{
+        specifiedOutputOf{#no
           	clazz
           id
           label
           syncIds
           type
         }
-        sponsorAwardId
+        sponsorAwardId#no
         subGrant {
           	clazz
           id
@@ -429,20 +430,20 @@ query {
           syncIds
           type
         }
-        subGrantOf{
+        subGrantOf{#no
         	clazz
           id
           label
           syncIds
           type
         }
-        subjectAreas{	clazz
+        subjectAreas{	clazz 
           id
           label
           syncIds
           type
         }
-        supportedPublicationOrOtherWork{
+        supportedPublicationOrOtherWork{ #no
           	clazz
           id
           label
@@ -452,8 +453,8 @@ query {
         syncIds
         title
         totalAwardAmount
-        type
-        websites{
+        type #keep and use to separate org types on the org entity page
+        websites{ # i don't think we need this one.  Different from professional links
           	clazz
           id
           label
@@ -484,6 +485,7 @@ query {
     }
   }
 }
+
 
 
 
