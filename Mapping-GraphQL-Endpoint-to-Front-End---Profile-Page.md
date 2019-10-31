@@ -8,12 +8,12 @@ Some questions are:
 4. How is "type" used versus "clazz"? "Label" vs "Name"?  Do we need both and if so, could we make the distinction clearer?
 5.  For our sample data set, could we setup a 3-5 people with all of (or most of) these attributes?
 
-# About Section including Photo
+# About Section (including Photo, Education/Training, Positions)
 ```graphql
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0003-1088-1043"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -23,25 +23,25 @@ query {
   ) {
     content {
       #could we combine these three and construct a new attribute of "name FML" and then remove the individual attributes?
-               firstName
-		middleName
-		lastName 
-		name #rename "name_LFM"
+    firstName #yes
+		middleName #yes
+		lastName #yes
+		name #don't want last, first...not sure if we'd need it anywhere else, but not on the about page
       #If we support all of these IDs, where would we display them?
-      	        id
-		uid
-		uin
-		scopusId
-		healthCareProviderId
-		eraCommonsId
-		netid
-		orcidId
-                researcherId
-		isiResearcherId
-		isni
-                overview
-      researchOverview
-      researchAreas{
+    id #yes, this would be the public id
+		uid #yes, 
+		uin #what is this?
+		scopusId #no
+		healthCareProviderId #no
+		eraCommonsId #no
+		netid #no
+		orcidId #on the publications page
+    researcherId #no
+		isiResearcherId #no
+		isni #no
+      overview # on the about page
+      researchOverview # on either the about page
+      researchAreas{ #research tab below publications
         clazz
         id
         label
