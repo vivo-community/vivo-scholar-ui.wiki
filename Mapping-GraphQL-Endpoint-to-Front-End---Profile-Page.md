@@ -13,7 +13,7 @@ Some questions are:
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0003-1088-1043"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -77,7 +77,7 @@ query {
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -129,7 +129,7 @@ query {
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -173,7 +173,7 @@ query {
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -247,7 +247,7 @@ query {
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -496,7 +496,7 @@ query {
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -538,7 +538,7 @@ query {
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -594,7 +594,7 @@ query {
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -736,7 +736,7 @@ query {
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -798,7 +798,7 @@ query {
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -842,7 +842,7 @@ query {
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -1154,7 +1154,7 @@ query {
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
+    filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
