@@ -4,7 +4,7 @@ Scholars-react provides the front-end for the [VIVO Scholars project](https://wi
 
 * Visit our [GraphQL Endpoint](https://scholars-discovery-scholars.cloud.duke.edu/gui)  
 
-* Copy & paste these [sample GraphQL queries](https://github.com/vivo-community/scholars-react/wiki/Sample-GraphQL-Queries-for-VIVO-Scholar) into the endpoint.  The endpoint will return data from our test [VIVO 1.11 site](https://vstf-vivo.cloud.duke.edu/people). For reference, these sample queries are capable of exposing the majority of data supported by VIVO core.  
+* Copy & paste these [sample GraphQL queries](https://github.com/vivo-community/scholars-react/wiki/Sample-GraphQL-Queries-for-Profile-Pages) into the endpoint.  The endpoint will return data from our test [VIVO 1.11 site](https://vstf-vivo.cloud.duke.edu/people). For reference, these sample queries are capable of exposing the majority of data supported by VIVO core.  
 
 ## View Actual GraphQL Queries Used in VIVO Scholars
 
