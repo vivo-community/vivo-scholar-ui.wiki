@@ -1,12 +1,11 @@
 ### Run queries here: https://scholars-discovery-scholars.cloud.duke.edu/gui
 
-Goal: To facilitate discussions around mapping the GraphQL endpoint to the front-end. The following queries assign all possible data elements in personsFacetedSearch to sections that roughly match the mockups.  Let's confirm which data elements should stay and need to be accounted for in the mockups (profile page, entity pages, and search).
-
+Goal: To facilitate discussions around mapping the GraphQL endpoint to the front-end. The following queries assign all possible data elements in the "people" endpoint to sections that roughly match the profile page mockup.  
 
 # About Section (including Photo, Education/Training, Positions)
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -70,7 +69,7 @@ query {
 # Contact Info
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -122,7 +121,7 @@ query {
 # Professional Links
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -166,7 +165,7 @@ query {
 # Background/Education
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -240,7 +239,7 @@ query {
 # Positions
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -489,7 +488,7 @@ query {
 # Extra Stuff
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -531,7 +530,7 @@ query {
 # Teaching & Mentoring
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -587,7 +586,7 @@ query {
 # Professional Activities
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -684,7 +683,7 @@ query {
 # Awards & Honors
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"orcid0000-0002-1304-8447"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -729,7 +728,7 @@ query {
 # Grants/Funding
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -791,7 +790,7 @@ query {
 # Patents
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -835,7 +834,7 @@ query {
 # Publications
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
@@ -1147,7 +1146,7 @@ query {
 #  Publishing Activities- In Progress
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"n7612"}],
     paging: { pageSize:100, pageNumber: 0,
