@@ -1,11 +1,12 @@
 # Collection Example
-http://openvivo.org/display/jou.2213-7793 
+
 ```graphql
 query {
   collections(
     boosts:[],
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"jou.2213-7793"}],
+    filters: [],
+    # Filter example:filters: [{field: "id", opKey: "EQUALS", value: "n4556"} ],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -168,13 +169,13 @@ query {
 
 ```
 # Concept Example
-http://openvivo.org/individual?uri=http%3A%2F%2Fid.worldcat.org%2Ffast%2F1112076
+
 ```graphql
 query {
-  conceptsFacetedSearch(
+  concepts(
     boosts:[],
     facets: [{field: "keywords"}],
-    filters: [{field:"name", opKey:"EQUALS", value:"Semantic Web"}],
+    filters: [],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -290,17 +291,16 @@ query {
 
 
 
-
 ```
 # Document Example 
-http://openvivo.org/display/n130559
+
 ```graphql
 
 query {
-  documentsFacetedSearch(
+  documents(
     boosts:[],
     facets: [{field: "keywords"}],
-    filters: [{field:"doi", opKey:"EQUALS", value:"http://doi.org/10.17605/OSF.IO/MRQ8X"}],
+    filters: [],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -605,13 +605,13 @@ query {
 
 ```
 # Organization Example  
-http://openvivo.org/display/grid.265892.2
+
 ```graphql
 query {
-organizationsFacetedSearch(
+organizations(
     boosts:[],
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"grid.265892.2"}],
+    filters: [],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -907,14 +907,13 @@ organizationsFacetedSearch(
 
 ```
 # Processes
-http://openvivo.org/display/eventVIVO2017 
 ```graphql
 
 query {
- processesFacetedSearch(
+ processes(
     boosts:[],
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"eventVIVO2017"}],
+    filters: [],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
@@ -1072,13 +1071,13 @@ query {
 
 ```
 # Relationship Example
-http://openvivo.org/display/jou.2213-7793 
+
 ```graphql
 query {
- relationshipsFacetedSearch(
+ relationships(
     boosts:[],
     facets: [{field: "keywords"}],
-    filters: [{field:"id", opKey:"EQUALS", value:"n17107"}],
+    filters: [],
     paging: { pageSize:100, pageNumber: 0,
         sort:{ 
           orders: [{direction: ASC, property:"name"}]
