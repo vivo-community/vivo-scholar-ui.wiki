@@ -2,7 +2,7 @@
 http://openvivo.org/display/jou.2213-7793 
 ```graphql
 query {
-  collectionsFacetedSearch(
+  collections(
     boosts:[],
     facets: [{field: "keywords"}],
     filters: [{field:"id", opKey:"EQUALS", value:"jou.2213-7793"}],
