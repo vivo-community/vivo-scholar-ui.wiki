@@ -13,7 +13,7 @@ query {
           orders: [{direction: ASC, property:"name"}]
         }  
     },
-    query: "*",
+    query: { q: "*" }
   ) {
     content {
       #could we combine these three and construct a new attribute of "name FML" and then remove the individual attributes?
@@ -23,12 +23,8 @@ query {
 		name #don't want last, first...not sure if we'd need it anywhere else, but not on the about page
       #If we support all of these IDs, where would we display them?
     id #yes, this would be the public id
-		uid #yes, 
-		uin #what is this?
 		scopusId #no
-		healthCareProviderId #no
 		eraCommonsId #no
-		netid #no
 		orcidId #on the publications page
     researcherId #no
 		isiResearcherId #no
