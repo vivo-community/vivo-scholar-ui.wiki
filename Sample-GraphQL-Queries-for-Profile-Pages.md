@@ -26,9 +26,7 @@ query {
 		scopusId #no
 		eraCommonsId #no
 		orcidId #on the publications page
-    researcherId #no
 		isiResearcherId #no
-		isni #no
       overview # on the about page
       researchOverview # on either the about page
       researchAreas{ #research tab below publications
