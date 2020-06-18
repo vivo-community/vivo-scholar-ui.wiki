@@ -1,4 +1,5 @@
-# Profile Example: https://vivo-scholars-scholars.cloud.duke.edu/entities/person/n5555 
+# Profile Example
+https://vivo-scholars-scholars.cloud.duke.edu/entities/person/n5555 
 
 ```graphql
 query {
