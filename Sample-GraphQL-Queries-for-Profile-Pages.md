@@ -1,3 +1,6 @@
+# Profile Example: https://vivo-scholars-scholars.cloud.duke.edu/entities/person/n5555 
+
+```graphql
 query {
   person(id: "n5555") {
     id
